@@ -223,5 +223,5 @@ MIT License
 
 ## Contact
 
-Your Name - your.email@example.com
-Project Link: https://github.com/yourusername/talk2DB
+Your Name - shreyasjagdale2004@gmail.com
+Project Link: https://github.com/SHREYASJAGDALE/talk2DB
